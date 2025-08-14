@@ -46,6 +46,7 @@ streamlit run app.py
 A new tab should automatically open in your web browser with the application running. You can now interact with the controls in the sidebar to generate and visualize your mesh-to-graph conversions! 
 
 Below are some screenshot of the application:
+![A visualization of the graph structure](images/image1.png)
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b7c07a6b-77bd-4475-ae4d-fa3cb8fb6c47" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f18bc0e0-7626-4333-8f9d-78121fc1c116" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/109e7ebd-7c48-4d29-b3fa-610a506d19a3" />
