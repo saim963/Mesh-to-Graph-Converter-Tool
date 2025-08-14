@@ -47,8 +47,6 @@ A new tab should automatically open in your web browser with the application run
 
 Below are some screenshot of the application:
 ![A visualization of the graph structure](images/image1.png)
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b7c07a6b-77bd-4475-ae4d-fa3cb8fb6c47" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f18bc0e0-7626-4333-8f9d-78121fc1c116" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/109e7ebd-7c48-4d29-b3fa-610a506d19a3" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b719a5aa-a13b-4bd6-b020-c4692d21171d" />
-
+![A visualization of the graph structure](images/image2.png)
+![A visualization of the graph structure](images/image3.png)
+![A visualization of the graph structure](images/image4.png)
